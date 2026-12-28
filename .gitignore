@@ -1,0 +1,11 @@
+# Exclude local session keylogger logs (keep .gitkeep)
+setup/keylogger/Windows/logs/*.log
+
+# Local secrets & signing keys
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+android/key.properties
+android/local.properties
